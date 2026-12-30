@@ -33,9 +33,9 @@
       <h3>Hi there! I'm Amira Mahmoud 👋</h3>
       <p>A <b>Computer Science TA</b> & <b>Software Engineer</b> focusing on <b>Backend (Laravel )</b> & <b>DevOps ( K8s, Terraform)</b>.</p>
       <ul>
-        <li>🎓 Teaching Assistant & Instructor at CS Faculty.</li>
-        <li>☁️ Building & Automating Cloud-Native Architectures.</li>
-        <li>💡 Mentoring developers & leading technical teams.</li>
+        <li> Teaching Assistant & Instructor at CS Faculty.</li>
+        <li> Building & Automating Cloud-Native Architectures.</li>
+        <li></li> Mentoring developers & leading technical teams.</li>
       </ul>
     </td>
   </tr>
